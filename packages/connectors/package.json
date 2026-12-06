@@ -17,7 +17,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@aws-sdk/client-cost-explorer": "^3.1175.0",
+    "@aws-sdk/client-cost-explorer": "^3.1184.0",
     "@azure/identity": "^4.14.1",
     "@fns/core": "1.0.0"
   },
