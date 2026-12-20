@@ -17,7 +17,7 @@
     "@fastify/rate-limit": "^11.3.0",
     "@fns/connectors": "1.0.0",
     "@fns/core": "1.0.0",
-    "fastify": "^5.12.8",
+    "fastify": "^5.12.10",
     "zod": "^4.6.7"
   },
   "devDependencies": {
